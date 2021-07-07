@@ -1,6 +1,6 @@
 # Files API
 
-You can store your training data on GPT3 for faster more efficient use of the [Answers](Answers.md), [Search](Searches.md) and [Classifications](Classifications.md) endpoints. We give you 3 ways to create files. Either an array of arrays, a file resource or a string.
+You can store your training data on GPT3 for faster more efficient use of the [Answers](answers), [Search](Searches.md) and [Classifications](Classifications.md) endpoints. We give you 3 ways to create files. Either an array of arrays, a file resource or a string.
 
 See the OpenAI docs on [Files](https://beta.openai.com/docs/api-reference/files).
 

@@ -66,7 +66,7 @@ You can also tweak values like `temperature` in the input to come up with more c
 
 ## Using a File ID
 
-You can also provide a [file ID](Files.md) instead of a data array. This allows you to use a much larger data set of up to 150mb, based on the current OpenAI [limitations](https://beta.openai.com/docs/api-reference/files/upload).
+You can also provide a [file ID](files) instead of a data array. This allows you to use a much larger data set of up to 150mb, based on the current OpenAI [limitations](https://beta.openai.com/docs/api-reference/files/upload).
 
 ```php
 use SiteOrigin\OpenAI\Client;
