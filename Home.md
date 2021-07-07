@@ -28,3 +28,9 @@ $completions = $client->completions(Engines::DAVINCI)->complete("The most import
 
 Easy. Now we can dive into all the specific API calls.
 
+* [Engines](Engines.md)
+* [Completions](Completions.md)
+* [Searches](Searches.md)
+* [Classifications](Classifications.md)
+* [Answers](Answers.md)
+* [Files](Files.md)
