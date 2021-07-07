@@ -1,1 +1,7 @@
-This is the sidebar.
+* [Introduction](Home.md)
+* [Engines](Engines.md)
+* [Completions](Completions.md)
+* [Searches](Searches.md)
+* [Classifications](Classifications.md)
+* [Answers](Answers.md)
+* [Files](Files.md)
